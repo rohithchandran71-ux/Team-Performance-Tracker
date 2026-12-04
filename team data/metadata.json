@@ -1,0 +1,6 @@
+{
+  "name": "Cricket Team Performance Tracker",
+  "description": "Full-stack cricket team management and performance tracking platform with Captain and Player roles, Team ID sharing, roster analytics, and stat comparison dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
